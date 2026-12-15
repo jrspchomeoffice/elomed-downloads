@@ -1,0 +1,1 @@
+{"buildCommand":"mkdir -p public && cat part-aa part-ab > public/EloMed-instalador.exe && cp EloMed.apk public/EloMed.apk && printf 'EloMed downloads' > public/index.html","outputDirectory":"public","framework":null}
